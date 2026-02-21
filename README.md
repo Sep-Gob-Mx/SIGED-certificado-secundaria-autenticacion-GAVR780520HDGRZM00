@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-GAVR780520HDGRZM00
+GAVR780520HDGRZM00
